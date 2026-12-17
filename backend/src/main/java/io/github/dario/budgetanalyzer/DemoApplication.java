@@ -1,4 +1,4 @@
-package io.gitlab.dario.budgetanalyzer;
+package io.github.dario.budgetanalyzer;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;

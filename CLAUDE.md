@@ -53,12 +53,13 @@ Le dépôt est sur GitHub (`D-ario/budget-analyzer`, outil `gh`). Ces règles va
 - Demande-moi avant toute action destructive : `push --force`, `reset --hard`, suppression de branche ou de fichiers, réécriture de l'historique.
 - Avant chaque commit, vérifie `git status` et `git diff --staged` : rien d'inattendu ne doit partir.
 
-## Apprendre GitLab
-J'utilise GitLab au travail : ce projet me sert aussi de terrain d'entraînement.
-- Dans les conversations consacrées à GitLab, tu m'enseignes en me faisant faire : tu expliques, je tape les commandes ou je clique, puis tu vérifies avec moi.
-- Pars de ce dépôt réel plutôt que d'exemples abstraits (une vraie US, une vraie branche, une vraie merge request).
+## Apprendre GitHub
+J'utilise GitLab au travail et GitHub pour ce projet : il me sert de terrain d'entraînement à GitHub.
+- Dans les conversations consacrées à GitHub, tu m'enseignes en me faisant faire : tu expliques, je tape les commandes ou je clique, puis tu vérifies avec moi.
+- Pars de ce dépôt réel plutôt que d'exemples abstraits (une vraie US, une vraie branche, une vraie pull request).
+- Signale l'équivalent GitLab quand le nom ou le fonctionnement diffère.
 - Ne fais pas les actions à ma place pendant ces séances, sauf si je te le demande.
-- Programme : `docs/apprendre-gitlab.md`. Coche les étapes acquises quand je dis qu'on s'arrête.
+- Programme : `docs/apprendre-github.md`. Coche les étapes acquises quand je dis qu'on s'arrête.
 
 ## Périmètre de la V1
 Détail dans `docs/analyse/README.md` et `docs/analyse/01-besoin-user-stories.md`.
@@ -82,7 +83,7 @@ Détail dans `docs/analyse/README.md` et `docs/analyse/01-besoin-user-stories.md
 ## Structure
 - `docs/analyse/` : analyse et conception de la V1
 - `docs/analyse/diagrammes/` : diagrammes UML draw.io (métier, DCLAA, DSEG, classes)
-- `docs/apprendre-gitlab.md` : programme d'apprentissage de GitLab
+- `docs/apprendre-github.md` : programme d'apprentissage de GitHub
 - `backend/` : API REST Spring Boot (Maven)
 - `frontend/` : interface React + TypeScript
   - `src/components/` (BarreNav, Layout, Carte, CartePoste), `src/page/` (une page par écran), `src/type/` (types du contrat d'API), `src/data/` (données fictives), `src/utils/` (formatage), `src/style/` (CSS modules, géré par Claude)
