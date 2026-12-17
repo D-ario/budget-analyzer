@@ -1,4 +1,4 @@
-package io.gitlab.dario.budgetanalyzer;
+package io.github.dario.budgetanalyzer;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
