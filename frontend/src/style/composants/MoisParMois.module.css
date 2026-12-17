@@ -46,3 +46,39 @@
   color: var(--couleur-texte);
   font-weight: 500;
 }
+
+/* Détail d'un mois au survol (ton composant passé à <Tooltip content>) :
+   .detail   la boîte
+   .titre    le mois
+   .ligne    un libellé à gauche, son montant à droite
+   .mention  « Mois incomplet » */
+.detail {
+  min-width: 12rem;
+  background: var(--couleur-panneau);
+  border: 1px solid var(--couleur-bordure);
+  border-radius: var(--rayon);
+  padding: var(--espace-s) var(--espace-m);
+}
+
+.titre {
+  margin: 0 0 var(--espace-xs);
+  font-weight: 500;
+}
+
+.ligne {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--espace-m);
+  margin: 0;
+}
+
+.mention {
+  margin: var(--espace-xs) 0 0;
+  color: var(--couleur-texte-doux);
+}
+
+/* Légende en haut à gauche : collée au bord, comme le titre et la note de la carte */
+.graphique :global(.recharts-legend-wrapper) {
+  left: 0 !important;            /* Recharts écrit la position en ligne */
+  padding-bottom: var(--espace-s);
+}
