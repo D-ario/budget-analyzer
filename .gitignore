@@ -1,0 +1,22 @@
+# Java et Front
+target/
+node_modules/
+dist/
+
+# Secrets et réglages personnels
+.env
+.env.*
+!.env.example
+CLAUDE.local.md
+.claude/settings.local.json
+
+# Relevés bancaires : seul l'exemple fictif est versionné
+*.csv
+*.pdf
+!docs/analyse/exemple-releve-fictif.csv
+
+# IDE et système
+.idea/
+*.iml
+.vscode/
+.DS_Store

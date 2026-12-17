@@ -1,0 +1,87 @@
+/* ==========================================================================
+   budget-analyzer — styles globaux
+   À importer une seule fois, dans main.tsx.
+   Ce fichier ne contient que la charte (variables) et les règles de base.
+   Tout le reste vit dans les fichiers .module.css de chaque composant.
+   ========================================================================== */
+
+:root {
+  /* --- Couleurs de fond et de texte ------------------------------------ */
+  --couleur-fond: #f6f5f1;          /* fond de page, blanc cassé chaud      */
+  --couleur-panneau: #ffffff;       /* fond des cartes et de la barre       */
+  --couleur-texte: #1f1e1c;
+  --couleur-texte-doux: #6b6862;    /* sous-titres, légendes                */
+  --couleur-bordure: #e4e1d9;       /* bords fins des cartes, séparateurs   */
+  --couleur-survol: #efede7;        /* fond au survol d'un lien             */
+  --couleur-accent: #1f1e1c;        /* soulignement du lien actif, boutons  */
+
+  /* --- Couleurs par groupe (06-maquettes, « Charte de base ») ----------
+     Une couleur fixe par groupe, la même dans tous les graphiques.       */
+  --couleur-revenus: #2a9d8f;
+  --couleur-besoins: #3a6ea5;
+  --couleur-envies: #e07a3f;
+  --couleur-epargne: #5a9e4b;
+  --couleur-echanges: #9a958c;
+
+  /* --- Respecté / dépassé (RG15) --------------------------------------- */
+  --couleur-ok: #2f8a3e;
+  --couleur-ko: #c0392b;
+
+  /* --- Typographie ----------------------------------------------------- */
+  --police-texte: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --police-titre: "Iowan Old Style", "Palatino Linotype", Georgia, serif;
+  --taille-legende: 0.8125rem;      /* 13 px */
+  --taille-texte: 0.9375rem;        /* 15 px */
+  --taille-intertitre: 1.0625rem;   /* 17 px */
+  --taille-titre: 1.875rem;         /* 30 px */
+
+  /* --- Espacements et formes ------------------------------------------- */
+  --espace-xs: 4px;
+  --espace-s: 8px;
+  --espace-m: 16px;
+  --espace-l: 24px;
+  --espace-xl: 40px;
+  --rayon: 10px;
+  --largeur-max: 1120px;            /* largeur maximale du contenu          */
+}
+
+/* --- Règles de base ------------------------------------------------------ */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--couleur-fond);
+  color: var(--couleur-texte);
+  font-family: var(--police-texte);
+  font-size: var(--taille-texte);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3 {
+  margin: 0;
+  font-weight: 500;
+}
+
+h1 {
+  font-family: var(--police-titre);
+  font-weight: 400;
+  font-size: var(--taille-titre);
+  line-height: 1.2;
+}
+
+h2,
+h3 {
+  font-size: var(--taille-intertitre);
+}
+
+a {
+  color: inherit;
+}

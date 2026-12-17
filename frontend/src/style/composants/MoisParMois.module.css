@@ -1,0 +1,48 @@
+/* MoisParMois : le graphique en barres groupées « Mois par mois » (US12).
+   Classes :
+   .graphique  le graphique entier (Recharts dessine tout à l'intérieur)
+   Recharts crée lui-même ses éléments avec des classes « recharts-… » : on les atteint
+   avec :global(…) pour que le CSS module ne les renomme pas. */
+
+.graphique {
+  width: 100%;
+  max-height: 24rem;
+  aspect-ratio: 1.6;
+  font-family: var(--police-texte);
+  font-size: var(--taille-legende);
+}
+
+/* Quadrillage et axes : discrets, aux couleurs du reste de l'appli */
+.graphique :global(.recharts-cartesian-grid line) {
+  stroke: var(--couleur-bordure);
+}
+
+.graphique :global(.recharts-cartesian-axis-tick-value) {
+  fill: var(--couleur-texte-doux);
+  font-size: var(--taille-legende);
+}
+
+.graphique :global(.recharts-cartesian-axis-line),
+.graphique :global(.recharts-cartesian-axis-tick-line) {
+  stroke: var(--couleur-bordure);
+}
+
+/* Légende : texte simple, sans cadre */
+.graphique :global(.recharts-legend-item-text) {
+  color: var(--couleur-texte-doux) !important;   /* Recharts écrit la couleur en ligne */
+}
+
+/* Tooltip : même habillage qu'une carte (bord fin, coins arrondis, fond blanc).
+   !important car Recharts écrit ces valeurs directement sur l'élément. */
+.graphique :global(.recharts-default-tooltip) {
+  background: var(--couleur-panneau) !important;
+  border: 1px solid var(--couleur-bordure) !important;
+  border-radius: var(--rayon) !important;
+  padding: var(--espace-s) var(--espace-m) !important;
+}
+
+.graphique :global(.recharts-tooltip-label) {
+  margin: 0 0 var(--espace-xs);
+  color: var(--couleur-texte);
+  font-weight: 500;
+}

@@ -1,0 +1,25 @@
+/* Carte : le bloc à bord fin et coins arrondis, réutilisé sur tous les écrans.
+   Classes :
+   .carte  le bloc lui-même
+   .titre  le titre de la carte (facultatif)
+   .note   la petite phrase grise sous le titre (facultative) */
+
+.carte {
+  background: var(--couleur-panneau);
+  border: 1px solid var(--couleur-bordure);
+  border-radius: var(--rayon);
+  padding: var(--espace-l);
+  min-width: 0;              /* évite qu'un contenu trop large fasse déborder une grille */
+}
+
+.titre {
+  font-size: var(--taille-intertitre);
+  font-weight: 500;
+  margin: 0;
+}
+
+.note {
+  margin: var(--espace-xs) 0 var(--espace-m);
+  color: var(--couleur-texte-doux);
+  font-size: var(--taille-legende);
+}

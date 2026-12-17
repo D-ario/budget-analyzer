@@ -1,0 +1,79 @@
+/* BarreNavigation : la barre en haut de tous les écrans (06-maquettes, « Navigation »).
+   Classes :
+   .barre     l'élément le plus extérieur de la barre (toute la largeur de l'écran)
+   .interieur le conteneur centré qui aligne le nom de l'appli et les liens
+   .marque    le nom « budget-analyzer » à gauche
+   .liens     la liste des liens
+   .lien      chaque lien
+   .actif     à ajouter EN PLUS de .lien sur le lien de la page en cours */
+
+.barre {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: var(--couleur-panneau);
+  border-bottom: 1px solid var(--couleur-bordure);
+}
+
+.interieur {
+  max-width: var(--largeur-max);
+  margin-inline: auto;
+  padding: 0 var(--espace-l);
+  display: flex;
+  flex-wrap: wrap;           /* sur petit écran, les liens passent sous le nom de l'appli */
+  align-items: center;
+  column-gap: var(--espace-l);
+  row-gap: var(--espace-xs);
+  min-height: 56px;
+  padding-block: var(--espace-s);
+}
+
+/* Empêche un enfant (par exemple un <nav> autour de la liste) d'être plus large que la barre */
+.interieur > * {
+  min-width: 0;
+  max-width: 100%;
+}
+
+.marque {
+  font-family: var(--police-titre);
+  font-size: 1.125rem;
+  white-space: nowrap;
+  text-decoration: none;
+}
+
+.liens {
+  display: flex;
+  gap: var(--espace-xs);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  overflow-x: auto;          /* sur petit écran, les liens défilent au lieu de déborder */
+}
+
+.lien {
+  display: block;
+  padding: 6px 12px;
+  border-radius: 999px;
+  color: var(--couleur-texte-doux);
+  font-size: var(--taille-texte);
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background-color 0.15s, color 0.15s;
+}
+
+.lien:hover {
+  background: var(--couleur-survol);
+  color: var(--couleur-texte);
+}
+
+.actif {
+  background: var(--couleur-survol);
+  color: var(--couleur-texte);
+  font-weight: 500;
+}
+
+@media (max-width: 600px) {
+  .interieur {
+    padding-inline: var(--espace-m);
+  }
+}

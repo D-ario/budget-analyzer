@@ -1,0 +1,79 @@
+/* CartePoste : le contenu d'une carte de la règle 50 / 20 / 30 (06-maquettes, E1 ; US11, RG15).
+   À utiliser DANS une <Carte titre="Besoins · 50 %">.
+   Classes :
+   .chiffre       le gros montant (« 870 € ») ; mettre .unite dedans pour « / mois »
+   .unite         la petite mention grise à côté du gros montant
+   .detail        la ligne grise sous le montant (« 48 % · cible 900 € »)
+   .jauge         la barre grise qui contient le remplissage et le trait de cible
+   .remplissage   la partie colorée de la jauge ; largeur en % avec style={{width: ...}}
+                  + UNE des classes de groupe : .besoin, .envie ou .epargne
+   .cible         le trait noir qui marque la cible ; position avec style={{left: ...}}
+   .statut        la ligne du bas (« −30 € dans les clous ») ; ajouter .ok ou .ko en plus */
+
+.chiffre {
+  margin: 0;
+  font-family: var(--police-titre);
+  font-size: 1.75rem;
+  line-height: 1.2;
+}
+
+.unite {
+  font-family: var(--police-texte);
+  font-size: var(--taille-texte);
+  color: var(--couleur-texte-doux);
+}
+
+.detail {
+  margin: var(--espace-xs) 0 var(--espace-m);
+  color: var(--couleur-texte-doux);
+  font-size: var(--taille-legende);
+}
+
+.jauge {
+  position: relative;
+  height: 8px;
+  border-radius: 999px;
+  background: var(--couleur-bordure);
+  margin-bottom: var(--espace-m);
+}
+
+.remplissage {
+  height: 100%;
+  max-width: 100%;
+  border-radius: 999px;
+}
+
+.besoin {
+  background: var(--couleur-besoins);
+}
+
+.envie {
+  background: var(--couleur-envies);
+}
+
+.epargne {
+  background: var(--couleur-epargne);
+}
+
+.cible {
+  position: absolute;
+  top: -4px;
+  bottom: -4px;
+  width: 2px;
+  margin-left: -1px;         /* centre le trait sur la position demandée */
+  background: var(--couleur-texte);
+}
+
+.statut {
+  margin: 0;
+  font-size: var(--taille-legende);
+  font-weight: 500;
+}
+
+.ok {
+  color: var(--couleur-ok);
+}
+
+.ko {
+  color: var(--couleur-ko);
+}

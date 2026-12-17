@@ -1,0 +1,17 @@
+name: User story
+description: Une US de l'analyse à développer
+body:
+  - type: input
+    id: us
+    attributes:
+      label: US et RG concernées
+      placeholder: US01, RG04
+    validations:
+      required: true
+  - type: textarea
+    id: fini
+    attributes:
+      label: C'est fini quand
+      value: "- [ ] "
+    validations:
+      required: true

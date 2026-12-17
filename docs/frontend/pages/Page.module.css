@@ -1,0 +1,52 @@
+/* Page : styles partagés par les 5 pages et la page introuvable.
+   Un même fichier .module.css peut être importé par plusieurs composants.
+   Classes :
+   .entete      le haut de page (titre + phrase d'introduction)
+   .chapo       la phrase grise sous le titre
+   .grille      une grille de cartes qui passe à la ligne toute seule
+   .vide        le contenu centré d'un écran vide ou introuvable
+   .lienBouton  un lien qui a l'air d'un bouton (ex. « Retour au tableau de bord ») */
+
+.entete {
+  margin-bottom: var(--espace-l);
+}
+
+.chapo {
+  margin: var(--espace-xs) 0 0;
+  max-width: 60rem;
+  color: var(--couleur-texte-doux);
+}
+
+.grille {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+  gap: var(--espace-m);
+}
+
+.vide {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--espace-m);
+  padding: var(--espace-xl) var(--espace-m);
+  text-align: center;
+}
+
+.vide p {
+  margin: 0;
+  color: var(--couleur-texte-doux);
+}
+
+.lienBouton {
+  display: inline-block;
+  padding: 8px 16px;
+  border-radius: 999px;
+  background: var(--couleur-accent);
+  color: var(--couleur-panneau);
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.lienBouton:hover {
+  opacity: 0.85;
+}
