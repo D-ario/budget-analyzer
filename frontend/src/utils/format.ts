@@ -1,6 +1,7 @@
 const formateurEuro = new Intl.NumberFormat("fr-FR", {style: "currency", currency: "EUR", maximumFractionDigits: 0});
 const formateurEcart = new Intl.NumberFormat("fr-FR", {style: "currency", currency: "EUR", maximumFractionDigits: 0, signDisplay: "exceptZero"});
 const formateurDate = new Intl.DateTimeFormat("fr-FR", {month: "long", year: "numeric"});
+const formateurMois = new Intl.DateTimeFormat("fr-FR", {month: "long"});
 
 export function formatEuro(montant: number): string {
     return formateurEuro.format(montant);
@@ -13,4 +14,8 @@ export function formatEcart(montant: number): string {
 
 export function formatDate(date: string): string {
     return formateurDate.format(new Date(date));
+}
+
+export function formatMois(date: string): string {
+    return formateurMois.format(new Date(date));
 }

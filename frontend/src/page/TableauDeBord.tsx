@@ -4,6 +4,8 @@ import {regle503020} from "../data/regle503020.ts";
 import {formatDate, formatEuro} from "../utils/format.ts";
 import {Link} from "react-router";
 import {MoisParMois} from "../components/MoisParMois.tsx";
+import {Carte} from "../components/Carte.tsx";
+import {moisParMois} from "../data/moisParMois.ts";
 
 export function TableauDeBord() {
 
@@ -41,7 +43,9 @@ export function TableauDeBord() {
                 </ul>
             </section>
 
-            <MoisParMois />
+            <Carte titre={"Mois par mois"} note={`De ${formatDate(moisParMois[0].mois)} à ${formatDate(moisParMois[moisParMois.length - 1].mois)} · le mois en cours est plus pâle`}>
+                <MoisParMois/>
+            </Carte>
         </>
     )
 }
