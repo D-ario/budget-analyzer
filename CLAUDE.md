@@ -75,7 +75,7 @@ Détail dans `docs/analyse/README.md` et `docs/analyse/01-besoin-user-stories.md
 
 ## Stack et commandes
 - Back : Java 25, Maven, Spring Boot (version à fixer à la création), PostgreSQL dans Docker, Flyway.
-- Front : React 19 + TypeScript, Vite, react-router, CSS modules ; bibliothèque de graphiques à choisir pour US12.
+- Front : React 19 + TypeScript, Vite, react-router, CSS modules ; Recharts pour les graphiques.
 - Base : `docker compose up -d`
 - Back (dans `backend/`) : compiler `./mvnw clean verify` · tests `./mvnw test` · lancer `./mvnw spring-boot:run`
 - Front (dans `frontend/`) : lancer `npm run dev` · compiler `npm run build` · vérifier `npx tsc -b` et `npx eslint src`
@@ -86,16 +86,16 @@ Détail dans `docs/analyse/README.md` et `docs/analyse/01-besoin-user-stories.md
 - `docs/apprendre-github.md` : programme d'apprentissage de GitHub
 - `backend/` : API REST Spring Boot (Maven)
 - `frontend/` : interface React + TypeScript
-  - `src/components/` (BarreNav, Layout, Carte, CartePoste), `src/page/` (une page par écran), `src/type/` (types du contrat d'API), `src/data/` (données fictives), `src/utils/` (formatage), `src/style/` (CSS modules, géré par Claude)
+  - `src/components/` (BarreNav, Layout, Carte, CartePoste, MoisParMois), `src/page/` (une page par écran), `src/type/` (types du contrat d'API), `src/data/` (données fictives), `src/utils/` (formatage), `src/style/` (CSS modules, géré par Claude)
 - `docker-compose.yml` : PostgreSQL pour le développement (à créer)
 - `.github/` (CI, modèles, ruleset) et `.githooks/` (refus du push sur `main`)
 - Organisation des packages du back : à définir
 
 ## État actuel
 - Fait : analyse et conception de la V1 rédigées dans `docs/analyse/` (version 1, à relire).
-- Fait côté front (données fictives) : navigation et routes des 5 écrans ; E1 tableau de bord, US11 (règle 50 / 20 / 30 : trois cartes avec jauge, statut vert/rouge, écran vide si aucun mois complet). `CartePoste.tsx` et `utils/format.ts` ont été écrits par Claude (à relire et à comprendre).
+- Fait côté front (données fictives) : navigation et routes des 5 écrans ; E1 tableau de bord, US11 (règle 50 / 20 / 30 : trois cartes avec jauge, statut vert/rouge, écran vide si aucun mois complet), US12 (graphique « Mois par mois » avec Recharts, RG12 et RG13). `CartePoste.tsx` et `utils/format.ts` ont été écrits par Claude (à relire et à comprendre).
 - En cours : front du tableau de bord ; pages Opérations, Import, Règles et Paramètres encore vides.
-- Prochaine étape front : US12 (graphique « Mois par mois ») : choisir la bibliothèque de graphiques, écrire les types de `GET /api/tableau-de-bord/mois` (`07-contrat-api.md`, ligne 240), les données fictives, puis le composant. Ensuite US13, US14, et le sankey US15 en dernier.
+- Prochaine étape front : US13 (dépenses par catégorie, RG16). Ensuite US14, et le sankey US15 en dernier.
 - Prochaine étape back : relire l'analyse et remplir le tableau « à vérifier » de `03-etude-csv-monabanq.md` avec un vrai export. Ensuite, générer le squelette du back avec Spring Initializr (Web, Data JPA, PostgreSQL Driver, Flyway, Validation) et lancer PostgreSQL dans Docker.
 <!-- Quand je dis qu'on s'arrête, mets à jour cette section et montre-moi ce qui a changé. -->
 
