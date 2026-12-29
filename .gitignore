@@ -14,6 +14,7 @@ CLAUDE.local.md
 *.csv
 *.pdf
 !docs/analyse/exemple-releve-fictif.csv
+!docs/analyse/exemple-releve-fictif-12-mois.csv
 
 # IDE et système
 .idea/

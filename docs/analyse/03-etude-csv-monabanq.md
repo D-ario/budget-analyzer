@@ -56,6 +56,15 @@ Bibliothèques possibles : la lecture ligne par ligne avec `BufferedReader` suff
 
 Le fichier est enregistré en UTF-8. Pour le test d'encodage, il faudra en faire une copie en Windows-1252. Une fois le vrai format connu, il faudra adapter ce fichier en gardant les mêmes cas particuliers.
 
+## Relevé fictif sur 12 mois
+
+[`exemple-releve-fictif-12-mois.csv`](exemple-releve-fictif-12-mois.csv) a le même format et sert à remplir la base pour travailler sur le tableau de bord : 285 opérations, toutes valides, de décembre 2025 à novembre 2026 (novembre est incomplet, RG12).
+
+- Avec les règles d'exemple de RG08, les totaux de chaque mois (RG13) sont exactement ceux de `frontend/src/data/moisParMois.ts` : le back est juste s'il renvoie les mêmes chiffres.
+- Il contient les 16 opérations valides du petit fichier : importer le petit après le grand donne 0 opération importée, 16 doublons et 2 lignes rejetées (RG04).
+- Netflix s'arrête en juillet 2026 : récurrent « absent du dernier mois » (RG17).
+- 39 opérations tombent dans « Autres » (RG07).
+
 ## Tests à prévoir pour le lecteur
 
 - Le fichier d'exemple donne 16 opérations valides et 2 lignes rejetées (lignes 16 et 17).
